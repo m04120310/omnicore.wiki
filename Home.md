@@ -7,13 +7,9 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 - [test_multisig_tx](#test_multisig_tx)
 
 **Gcoin governace feature rpcs**
-
-License
 - [*gcoin_applylicense] (#)
-- [gcoin_vote_for_license](#gcoin_vote_for_license)
 - [*gcoin_grantlicense] (#)
-
-Alliance
+- [gcoin_vote_for_license](#gcoin_vote_for_license)
 - [*gcoin_applyalliance] (#)
 - [*gcoin_vote_for_alliance] (#)
 - [gcoin_get_alliance_info_list](#gcoin_get_alliance_info_list)
@@ -31,6 +27,8 @@ Broadcast a simple class c (OP_RETURN) packet with given data into blockchain ne
 |data|Any string you want to put into packet|x|string|
 ### Example
 ./omnicore -testnet test_class_c "addr1" "addr2" "some_data"
+### Output
+tx hash
 
 ## test_class_b 
 ### Description
@@ -43,7 +41,8 @@ Broadcast a simple class b (multisig) packet with given data into blockchain net
 |data|Any string you want to put into packet|x|string|
 ### Example
 ./omnicore -testnet test_class_b "addr1" "addr2" "some_data"
-
+### Output
+tx hash
 
 ## test_multisig_tx
 ### Description
@@ -57,6 +56,8 @@ Sender will be Exodus address.
 |address|receiver address|o|string|
 ### Example
 ./omnicore -testnet test_multisig_tx "addr1" "addr2" ....
+### Output
+tx hash
 
 # Gcoin governace feature rpcs
 ## gcoin_vote_for_license
@@ -73,7 +74,8 @@ Only qualified alliance's vote will be valid.
 
 ### Example
 ./omnicore -testnet gcoin_vote_for_license "from_address" 1234 "approve"
-
+### Output
+tx hash
 
 ## gcoin_get_alliance_info_list
 ### Description
@@ -84,6 +86,15 @@ No parameters.
 
 ### Example
 ./omnicore -testnet gcoin_get_alliance_info_list
+### Output
+[
+    {
+        "address" : "mkpobptP1mSS6uzDAUE7uh23Wgq4MvXbPN",
+        "name" : "Gcoin alliance",
+        "data" : "First alliance. Address is exodus address.",
+        "url" : "https://github.com/m04120310/omnicore"
+    }
+]
 
 ## gcoin_get_alliacne_info_by_address
 ### Description
@@ -95,4 +106,13 @@ Show alliance info of given address.
 |address|alliance's address|o|string|
 
 ### Example
-./omnicore -testnet gcoin_get_alliacne_info_by_address "addr"
+./omnicore -testnet gcoin_get_alliacne_info_by_address mkpobptP1mSS6uzDAUE7uh23Wgq4MvXbPN
+### Output
+[
+    {
+        "address" : "mkpobptP1mSS6uzDAUE7uh23Wgq4MvXbPN",
+        "name" : "Gcoin alliance",
+        "data" : "First alliance. Address is exodus address.",
+        "url" : "https://github.com/m04120310/omnicore"
+    }
+]
