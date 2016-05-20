@@ -1,4 +1,4 @@
-Welcome to the omnicore with GCoin feature(governance structure) wiki!
+Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 
 #RPC list
 **Testing**
