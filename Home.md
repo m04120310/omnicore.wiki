@@ -7,7 +7,7 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 - [test_multisig_tx](#test_multisig_tx)
 
 **Gcoin governace feature rpcs**
-- [gcoin_applylicense]
+- [gcoin_applylicense] (#)
 - [gcoin_grantlicense]
 - [gcoin_vote_for_license](#gcoin_vote_for_license)
 - [gcoin_applyalliance]
