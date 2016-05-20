@@ -4,7 +4,7 @@ RPC list
 # Testing RPCs
 ## test_class_c 
 ### Description
-Broadcast a simple class c(OP_RETURN) packet with given data into blockchain network.
+Broadcast a simple class c (OP_RETURN) packet with given data into blockchain network.
 ### Parameters
 |Name|Description|Required|Type|
 |----|-----------|:------:|----|
@@ -16,7 +16,7 @@ Broadcast a simple class c(OP_RETURN) packet with given data into blockchain net
 
 ## test_class_b 
 ### Description
-Broadcast a simple class b(multisig) packet with given data into blockchain network.
+Broadcast a simple class b (multisig) packet with given data into blockchain network.
 ### Parameters
 |Name|Description|Required|Type|
 |----|-----------|:------:|----|
