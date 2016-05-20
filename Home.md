@@ -8,10 +8,10 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 
 **Gcoin governace feature rpcs**
 - [gcoin_applylicense] (#)
-- [gcoin_grantlicense]
+- [gcoin_grantlicense] (#)
 - [gcoin_vote_for_license](#gcoin_vote_for_license)
-- [gcoin_applyalliance]
-- [gcoin_vote_for_alliance]
+- [gcoin_applyalliance] (#)
+- [gcoin_vote_for_alliance] (#)
 - [gcoin_get_alliance_info_list](#gcoin_get_alliance_info_list)
 - [gcoin_get_alliacne_info_by_address](#gcoin_get_alliacne_info_by_address)
 
