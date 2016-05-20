@@ -62,8 +62,7 @@ Only qualified alliance's vote will be valid.
 List all alliance info.
 
 ### Parameters
-|Name|Description|Required|Type|
-|----|-----------|:------:|----|
+No parameters.
 
 ### Example
 ./omnicore -testnet gcoin_get_alliance_info_list
