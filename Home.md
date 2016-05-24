@@ -22,6 +22,7 @@ Alliance
 # Testing RPCs
 ## test_class_c 
 ### Description
+Tx Type: 101
 Broadcast a simple class c (OP_RETURN) packet with given data into blockchain network.
 ### Parameters
 |Name|Description|Required|Type|
@@ -36,6 +37,7 @@ tx hash
 
 ## test_class_b 
 ### Description
+Tx Type: 102
 Broadcast a simple class b (multisig) packet with given data into blockchain network.
 ### Parameters
 |Name|Description|Required|Type|
@@ -50,6 +52,7 @@ tx hash
 
 ## test_multisig_tx
 ### Description
+Tx Type: 103
 Broadcast a simple multisig packet into blockchain network.
 Just for testing if multisig will be mined into blockchain.
 Given address list has to contain at least 2 addresses, and can be up to 15 addresses.
@@ -66,6 +69,7 @@ tx hash
 # Gcoin governace feature rpcs
 ## gcoin_vote_for_license
 ### Description
+Tx Type: 500
 Broadcast a "vote for license" transaction into blockchain.
 Only qualified alliance's vote will be valid.
 
@@ -78,6 +82,24 @@ Only qualified alliance's vote will be valid.
 
 ### Example
 ./omnicore -testnet gcoin_vote_for_license "from_address" 1234 "approve"
+### Output
+tx hash
+
+## gcoin_vote_for_alliance
+### Description
+Tx Type: 501
+Broadcast a "vote for alliance" transaction into blockchain.
+Only qualified alliance's vote will be valid.
+
+### Parameters
+|Name|Description|Required|Type|
+|----|-----------|:------:|----|
+|from_address|sender's address. Must be alliance.|o|string|
+|to_address|address which is voted|o|string|
+|vote_type|approve or reject(in lower case)|o|string|
+
+### Example
+./omnicore -testnet gcoin_vote_for_alliance "from_address" "to_address" "approve"
 ### Output
 tx hash
 
