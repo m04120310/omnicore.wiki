@@ -1,10 +1,6 @@
 Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 
 #RPC list
-**Testing**
-- [test_class_c](#test_class_c)
-- [test_class_b](#test_class_b)
-- [test_multisig_tx](#test_multisig_tx)
 
 **Gcoin governace feature rpcs**
 
@@ -19,52 +15,10 @@ Alliance
 - [gcoin_get_alliance_info_list](#gcoin_get_alliance_info_list)
 - [gcoin_get_alliacne_info_by_address](#gcoin_get_alliacne_info_by_address)
 
-# Testing RPCs
-## test_class_c 
-### Description
-Tx Type: 101
-Broadcast a simple class c (OP_RETURN) packet with given data into blockchain network.
-### Parameters
-|Name|Description|Required|Type|
-|----|-----------|:------:|----|
-|from_address|sender's address|o|string|
-|to_address|receiver's address|o|string|
-|data|Any string you want to put into packet|x|string|
-### Example
-./omnicore -testnet test_class_c "addr1" "addr2" "some_data"
-### Output
-tx hash
-
-## test_class_b 
-### Description
-Tx Type: 102
-Broadcast a simple class b (multisig) packet with given data into blockchain network.
-### Parameters
-|Name|Description|Required|Type|
-|----|-----------|:------:|----|
-|from_address|sender's address|o|string|
-|to_address|receiver's address|o|string|
-|data|Any string you want to put into packet|x|string|
-### Example
-./omnicore -testnet test_class_b "addr1" "addr2" "some_data"
-### Output
-tx hash
-
-## test_multisig_tx
-### Description
-Tx Type: 103
-Broadcast a simple multisig packet into blockchain network.
-Just for testing if multisig will be mined into blockchain.
-Given address list has to contain at least 2 addresses, and can be up to 15 addresses.
-Sender will be Exodus address.
-### Parameters
-|Name|Description|Required|Type|
-|----|-----------|:------:|----|
-|address|receiver address|o|string|
-### Example
-./omnicore -testnet test_multisig_tx "addr1" "addr2" ....
-### Output
-tx hash
+**Testing**
+- [test_class_c](#test_class_c)
+- [test_class_b](#test_class_b)
+- [test_multisig_tx](#test_multisig_tx)
 
 # Gcoin governace feature rpcs
 ## gcoin_vote_for_license
@@ -142,3 +96,50 @@ Show alliance info of given address.
         "url" : "https://github.com/m04120310/omnicore"
     }
 ]
+
+# Testing RPCs
+## test_class_c 
+### Description
+Tx Type: 101
+Broadcast a simple class c (OP_RETURN) packet with given data into blockchain network.
+### Parameters
+|Name|Description|Required|Type|
+|----|-----------|:------:|----|
+|from_address|sender's address|o|string|
+|to_address|receiver's address|o|string|
+|data|Any string you want to put into packet|x|string|
+### Example
+./omnicore -testnet test_class_c "addr1" "addr2" "some_data"
+### Output
+tx hash
+
+## test_class_b 
+### Description
+Tx Type: 102
+Broadcast a simple class b (multisig) packet with given data into blockchain network.
+### Parameters
+|Name|Description|Required|Type|
+|----|-----------|:------:|----|
+|from_address|sender's address|o|string|
+|to_address|receiver's address|o|string|
+|data|Any string you want to put into packet|x|string|
+### Example
+./omnicore -testnet test_class_b "addr1" "addr2" "some_data"
+### Output
+tx hash
+
+## test_multisig_tx
+### Description
+Tx Type: 103
+Broadcast a simple multisig packet into blockchain network.
+Just for testing if multisig will be mined into blockchain.
+Given address list has to contain at least 2 addresses, and can be up to 15 addresses.
+Sender will be Exodus address.
+### Parameters
+|Name|Description|Required|Type|
+|----|-----------|:------:|----|
+|address|receiver address|o|string|
+### Example
+./omnicore -testnet test_multisig_tx "addr1" "addr2" ....
+### Output
+tx hash
