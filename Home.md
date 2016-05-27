@@ -3,12 +3,12 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 #Gcoin governace structure RPC list
 
 **License**
-- [*gcoin_applylicense] (#)
+- [gcoin_applylicense] (#gcoin_applylicense)
 - [gcoin_vote_for_license](#gcoin_vote_for_license)
-- [*gcoin_grantlicense] (#)
+- [gcoin_grantlicense] (#gcoin_grantlicense)
 
 **Alliance**
-- [*gcoin_applyalliance] (#)
+- [gcoin_applyalliance] (#gcoin_applyalliance)
 - [gcoin_vote_for_alliance] (#gcoin_vote_for_alliance)
 - [gcoin_get_alliance_info_list](#gcoin_get_alliance_info_list)
 - [gcoin_get_alliacne_info_by_address](#gcoin_get_alliacne_info_by_address)
@@ -18,10 +18,30 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 - [test_class_b](#test_class_b)
 - [test_multisig_tx](#test_multisig_tx)
 
+## gcoin_applylicense
+#### Description
+Tx Type: 54
+
+Creating a managed smart property does not automatically grant any tokens to the address that broadcasts the transaction. Instead two additional transaction types exist to actively manage the size of the token pool: Grant Tokens and Revoke Tokens.
+
+A property can be replaced and appended multiple times, even abandoning and un-abandoning it more than once. Appended properties must not be treated as the same asset in the UI or protocol parsers (the appended properties have independent values). When displaying a property, the UI should provide links to any related properties.(Related properties are the property which was replaced or appended by this property (if there is one) as well as any properties from the same issuer which replace or append this property.)
+#### Parameters
+|Name|Description|Required|Type|
+|----|-----------|:------:|----|
+|from_address|sender's address. Must be alliance.|o|string|
+|property_id|property id which is voted|o|string|
+|vote_type|approve or reject(in lower case)|o|string|
+#### Example
+./omnicore-cli -testnet "omni_sendissuancemanaged" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" 2 1 0 "" "" Property_name "" ""
+#### Output
+tx hash
+
 ## gcoin_vote_for_license
 #### Description
 Tx Type: 500
+
 Broadcast a "vote for license" transaction into blockchain.
+
 Only qualified alliance's vote will be valid.
 
 #### Parameters
@@ -36,10 +56,20 @@ Only qualified alliance's vote will be valid.
 #### Output
 tx hash
 
+## gcoin_gcoin_grantlicense
+#### Description
+Tx Type: 55
+
+## gcoin_applylicense
+#### Description
+Tx Type: 400
+
 ## gcoin_vote_for_alliance
 #### Description
 Tx Type: 501
+
 Broadcast a "vote for alliance" transaction into blockchain.
+
 Only qualified alliance's vote will be valid.
 
 #### Parameters
@@ -56,6 +86,7 @@ tx hash
 
 ## gcoin_get_alliance_info_list
 #### Description
+
 List all alliance info.
 
 #### Parameters
@@ -75,6 +106,7 @@ No parameters.
 
 ## gcoin_get_alliacne_info_by_address
 #### Description
+
 Show alliance info of given address.
 
 #### Parameters
@@ -97,7 +129,9 @@ Show alliance info of given address.
 ## test_class_c 
 #### Description
 Tx Type: 101
+
 Broadcast a simple class c (OP_RETURN) packet with given data into blockchain network.
+
 #### Parameters
 |Name|Description|Required|Type|
 |----|-----------|:------:|----|
