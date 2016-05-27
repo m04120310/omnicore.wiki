@@ -70,6 +70,8 @@ Tx Type: 55
 
 Issue or grant new units of managed tokens.
 
+A property can only be granted by the address issued corresponding license.
+
 #### Parameters
 |Name|Example|Required|Type|
 |----|-----------|:------:|----|
@@ -80,7 +82,7 @@ Issue or grant new units of managed tokens.
 |memo|"What ever you want for describing the property"|o|string|
 
 #### Example
-./omnicore-cli -testnet "omni_sendgrant" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" "" 2147483658 "1000" ""
+./omnicore-cli -testnet "omni_sendgrant" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" "mm7JJBx74hBCR93hYiW7rY5oxEVTsXs4Yp" 2147484791 "1000" "What ever you want for describing the property"
 #### Output
 2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9
 
