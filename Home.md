@@ -29,8 +29,14 @@ A property can be replaced and appended multiple times, even abandoning and un-a
 |Name|Description|Required|Type|
 |----|-----------|:------:|----|
 |from_address|sender's address. Must be alliance.|o|string|
-|property_id|property id which is voted|o|string|
-|vote_type|approve or reject(in lower case)|o|string|
+|Ecosystem||o|string|
+|Property Type||o|string|
+|Previous Property ID||o|string|
+|Property Category||o|string|
+|Property Subcategory||o|string|
+|Property Name||o|string|
+|Property URL||o|string|
+|Property Data||o|string|
 #### Example
 ./omnicore-cli -testnet "omni_sendissuancemanaged" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" 2 1 0 "" "" Property_name "" ""
 #### Output
