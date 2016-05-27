@@ -19,12 +19,12 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 - [test_multisig_tx](#test_multisig_tx)
 
 ## gcoin_vote_for_license
-### Description
+#### Description
 Tx Type: 500
 Broadcast a "vote for license" transaction into blockchain.
 Only qualified alliance's vote will be valid.
 
-### Parameters
+##### Parameters
 |Name|Description|Required|Type|
 |----|-----------|:------:|----|
 |from_address|sender's address. Must be alliance.|o|string|
