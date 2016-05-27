@@ -15,7 +15,7 @@ Alliance
 - [gcoin_get_alliance_info_list](#gcoin_get_alliance_info_list)
 - [gcoin_get_alliacne_info_by_address](#gcoin_get_alliacne_info_by_address)
 
-**Testing**
+***Testing***
 - [test_class_c](#test_class_c)
 - [test_class_b](#test_class_b)
 - [test_multisig_tx](#test_multisig_tx)
