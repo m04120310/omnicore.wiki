@@ -94,7 +94,6 @@ Show alliance info of given address.
     }
 ]
 
-# Testing RPCs
 ## test_class_c 
 ### Description
 Tx Type: 101
