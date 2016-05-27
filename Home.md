@@ -1,8 +1,6 @@
 Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 
-#RPC list
-
-*Gcoin governace feature rpcs*
+#Gcoin governace structure RPC list
 
 **License**
 - [*gcoin_applylicense] (#)
@@ -15,7 +13,7 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 - [gcoin_get_alliance_info_list](#gcoin_get_alliance_info_list)
 - [gcoin_get_alliacne_info_by_address](#gcoin_get_alliacne_info_by_address)
 
-***Testing**
+**Testing**
 - [test_class_c](#test_class_c)
 - [test_class_b](#test_class_b)
 - [test_multisig_tx](#test_multisig_tx)
