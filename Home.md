@@ -24,23 +24,25 @@ Tx Type: 54
 
 Creating a managed smart property does not automatically grant any tokens to the address that broadcasts the transaction. Instead two additional transaction types exist to actively manage the size of the token pool: Grant Tokens and Revoke Tokens.
 
+A property can only be granted by the address issued corresponding license.
+
 A property can be replaced and appended multiple times, even abandoning and un-abandoning it more than once. Appended properties must not be treated as the same asset in the UI or protocol parsers (the appended properties have independent values). When displaying a property, the UI should provide links to any related properties.(Related properties are the property which was replaced or appended by this property (if there is one) as well as any properties from the same issuer which replace or append this property.)
 #### Parameters
 |Name|Example|Required|Type|
 |----|-----------|:------:|----|
-|from_address|sender's address. Must be alliance.|o|string|
-|Ecosystem|1 (Mastercoin ecosystem)|o|int|
+|from_address|"mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" (can be any address)|o|string|
+|Ecosystem|1 (Mastercoin ecosystem), 2(Test Mastercoin ecosystem)|o|int|
 |Property Type|1 (new Indivisible tokens)|o|int|
 |Previous Property ID|0 (for a new smart property), otherwise (When "Property Type" indicates a property is being replaced or appended, "Previous Property ID" must be a currency ID created by the address)|o|int|
-|Property Category|"Orgnization"|o|string|
+|Property Category|"Organization"|o|string|
 |Property Subcategory|"Token"|o|string|
 |Property Name|"GcoinToken"|o|string|
 |Property URL|"gcoin.com.tw"|o|string|
 |Property Data|"What ever you want for describing the property"|o|string|
 #### Example
-./omnicore-cli -testnet "omni_sendissuancemanaged" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" 2 1 0 "" "" Property_name "" ""
+./omnicore-cli -testnet "omni_sendissuancemanaged" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" 2 1 0 "Organization" "Token" GcoinToken "gcoin.com.tw" "What ever you want for describing the property"
 #### Output
-tx hash
+2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9
 
 ## gcoin_vote_for_license
 #### Description
@@ -48,17 +50,17 @@ Tx Type: 500
 
 Broadcast a "vote for license" transaction into blockchain.
 
-Only qualified alliance's vote will be valid.
+Only Alliance's vote will be valid.
 
 #### Parameters
 |Name|Description|Required|Type|
 |----|-----------|:------:|----|
 |from_address|sender's address. Must be alliance.|o|string|
-|property_id|property id which is voted|o|string|
+|property_id|aimed property id to vote|o|string|
 |vote_type|approve or reject(in lower case)|o|string|
 
 #### Example
-./omnicore -testnet gcoin_vote_for_license "from_address" 1234 "approve"
+./omnicore -testnet gcoin_vote_for_license "from_address" 2147483651 "approve"
 #### Output
 tx hash
 
@@ -66,7 +68,23 @@ tx hash
 #### Description
 Tx Type: 55
 
-## gcoin_applylicense
+Issue or grant new units of managed tokens.
+
+#### Parameters
+|Name|Example|Required|Type|
+|----|-----------|:------:|----|
+|from_address|"mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc"(sender's address)|o|string|
+|to_address|"mm7JJBx74hBCR93hYiW7rY5oxEVTsXs4Yp"(receiver's address)|o|string|
+|Property ID|2147483658|o|number|
+|amount|"1,000"|o|number|
+|memo|"What ever you want for describing the property"|o|string|
+
+#### Example
+./omnicore-cli -testnet "omni_sendgrant" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" "" 2147483658 "1000" ""
+#### Output
+2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9
+
+## gcoin_applyAlliance
 #### Description
 Tx Type: 400
 
