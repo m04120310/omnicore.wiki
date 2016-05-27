@@ -26,17 +26,17 @@ Creating a managed smart property does not automatically grant any tokens to the
 
 A property can be replaced and appended multiple times, even abandoning and un-abandoning it more than once. Appended properties must not be treated as the same asset in the UI or protocol parsers (the appended properties have independent values). When displaying a property, the UI should provide links to any related properties.(Related properties are the property which was replaced or appended by this property (if there is one) as well as any properties from the same issuer which replace or append this property.)
 #### Parameters
-|Name|Description|Required|Type|
+|Name|Example|Required|Type|
 |----|-----------|:------:|----|
 |from_address|sender's address. Must be alliance.|o|string|
-|Ecosystem||o|string|
-|Property Type||o|string|
-|Previous Property ID||o|string|
-|Property Category||o|string|
-|Property Subcategory||o|string|
-|Property Name||o|string|
-|Property URL||o|string|
-|Property Data||o|string|
+|Ecosystem|1 (Mastercoin ecosystem)|o|int|
+|Property Type|1 (new Indivisible tokens)|o|int|
+|Previous Property ID|0 (for a new smart property), otherwise (When "Property Type" indicates a property is being replaced or appended, "Previous Property ID" must be a currency ID created by the address)|o|int|
+|Property Category|"Orgnization"|o|string|
+|Property Subcategory|"Token"|o|string|
+|Property Name|"GcoinToken"|o|string|
+|Property URL|"gcoin.com.tw"|o|string|
+|Property Data|"What ever you want for describing the property"|o|string|
 #### Example
 ./omnicore-cli -testnet "omni_sendissuancemanaged" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" 2 1 0 "" "" Property_name "" ""
 #### Output
