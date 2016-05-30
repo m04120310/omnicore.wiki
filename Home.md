@@ -43,7 +43,8 @@ A property can be replaced and appended multiple times, even abandoning and un-a
 #### Example
 ./omnicore-cli -testnet "omni_sendissuancemanaged" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" 2 1 0 "Organization" "Token" GcoinToken "gcoin.com.tw" "What ever you want for describing the property"
 #### Output
-2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9
+tx hash
+(e.g. 2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9)
 
 ## gcoin_vote_for_license
 #### Description
@@ -85,7 +86,7 @@ A property can only be granted by the address issued corresponding license.
 #### Example
 ./omnicore-cli -testnet "omni_sendgrant" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" "mm7JJBx74hBCR93hYiW7rY5oxEVTsXs4Yp" 2147484791 "1000" "What ever you want for describing the property"
 #### Output
-2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9
+tx hash
 
 ## gcoin_listproperties
 #### Description
@@ -125,7 +126,7 @@ Tx Type: 400
 #### Example
 ./omnicore-cli -testnet gcoin_apply_alliance “mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc” “Alliance_name” “http://url.com” “Alliance description"
 #### Output
-2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9
+tx hash
 
 ## gcoin_vote_for_alliance
 #### Description
