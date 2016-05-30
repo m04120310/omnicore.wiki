@@ -6,6 +6,7 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 - [gcoin_applylicense] (#gcoin_applylicense)
 - [gcoin_vote_for_license](#gcoin_vote_for_license)
 - [gcoin_grantlicense] (#gcoin_grantlicense)
+- [gcoin_listproperties] (#gcoin_listproperties)
 
 **Alliance**
 - [gcoin_applyalliance] (#gcoin_applyalliance)
@@ -86,9 +87,45 @@ A property can only be granted by the address issued corresponding license.
 #### Output
 2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9
 
+## gcoin_listproperties
+#### Description
+#### Example
+./omnicore-cli -testnet omni_listproperties
+#### Output
+[
+    ...
+    {
+        "propertyid" : 2147483657,
+        "name" : "NTU_managed_20160520_4",
+        "category" : "",
+        "subcategory" : "",
+        "data" : "",
+        "url" : "",
+        "divisible" : false,
+        "approve threshold" : 1,
+        "approve count" : 0
+    },
+    {
+        "propertyid" : 2147483658,
+        "name" : "NTU_managed_20160527",
+        "category" : "",
+        "subcategory" : "",
+        "data" : "",
+        "url" : "",
+        "divisible" : false,
+        "approve threshold" : 1,
+        "approve count" : 1
+    }
+]
+
+
 ## gcoin_applyAlliance
 #### Description
 Tx Type: 400
+#### Example
+./omnicore-cli -testnet gcoin_apply_alliance “mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc” “Alliance_name” “http://url.com” “Alliance description"
+#### Output
+2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9
 
 ## gcoin_vote_for_alliance
 #### Description
