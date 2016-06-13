@@ -3,7 +3,7 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 #Gcoin governace structure RPC list
 
 **License**
-- [gcoin_applylicense] (#gcoin_applylicense)
+- [gcoin_applylicense] (#gcoin_apply_license)
 - [gcoin_vote_for_license](#gcoin_vote_for_license)
 - [gcoin_grantlicense] (#gcoin_grantlicense)
 - [gcoin_listproperties] (#gcoin_listproperties)
