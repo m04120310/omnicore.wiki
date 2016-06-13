@@ -3,7 +3,7 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 #Gcoin governace structure RPC list
 
 **License**
-- [gcoin_applylicense] (#gcoin_apply_license)
+- [gcoin_apply_license] (#gcoin_apply_license)
 - [gcoin_vote_for_license](#gcoin_vote_for_license)
 - [gcoin_grantlicense] (#gcoin_grantlicense)
 - [gcoin_listproperties] (#gcoin_listproperties)
@@ -19,7 +19,7 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 - [test_class_b](#test_class_b)
 - [test_multisig_tx](#test_multisig_tx)
 
-## gcoin_applylicense
+## gcoin_apply_license
 #### Description
 Tx Type: 54
 
