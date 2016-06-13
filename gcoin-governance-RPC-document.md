@@ -9,7 +9,7 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 - [gcoin_listproperties] (#gcoin_listproperties)
 
 **Alliance**
-- [gcoin_applyalliance] (#gcoin_applyalliance)
+- [gcoin_apply_alliance] (#gcoin_apply_alliance)
 - [gcoin_vote_for_alliance] (#gcoin_vote_for_alliance)
 - [gcoin_get_alliance_info_list](#gcoin_get_alliance_info_list)
 - [gcoin_get_alliacne_info_by_address](#gcoin_get_alliacne_info_by_address)
@@ -120,7 +120,7 @@ tx hash
 ]
 
 
-## gcoin_applyAlliance
+## gcoin_apply_alliance
 #### Description
 Tx Type: 400
 #### Example
