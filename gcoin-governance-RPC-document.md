@@ -7,6 +7,8 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 - [gcoin_vote_for_license](#gcoin_vote_for_license)
 - [gcoin_grantlicense] (#gcoin_grantlicense)
 - [gcoin_listproperties] (#gcoin_listproperties)
+- [gcoin_apply_license_and_fund] (#gcoin_apply_license_and_fund)
+- [gcoin_vote_for_license_and_fund](#gcoin_vote_for_license_and_fund)
 
 **Alliance**
 - [gcoin_apply_alliance] (#gcoin_apply_alliance)
@@ -119,6 +121,55 @@ tx hash
     }
 ]
 
+## gcoin_apply_license_and_fund
+#### Description
+Tx Type: 502
+
+Creating a managed smart property does not automatically grant any tokens to the address that broadcasts the transaction. Instead two additional transaction types exist to actively manage the size of the token pool: Grant Tokens and Revoke Tokens.
+
+A property can only be granted by the address issued corresponding license.
+
+A property can be replaced and appended multiple times, even abandoning and un-abandoning it more than once. Appended properties must not be treated as the same asset in the UI or protocol parsers (the appended properties have independent values). When displaying a property, the UI should provide links to any related properties.(Related properties are the property which was replaced or appended by this property (if there is one) as well as any properties from the same issuer which replace or append this property.)
+
+#### Parameters
+|Name|Example|Required|Type|
+|----|-----------|:------:|----|
+|from_address|"mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" (can be any address)|o|string|
+|Ecosystem|1 (Mastercoin ecosystem), 2(Test Mastercoin ecosystem)|o|int|
+|Property Type|1 (new Indivisible tokens)|o|int|
+|Previous Property ID|0 (for a new smart property), otherwise (When "Property Type" indicates a property is being replaced or appended, "Previous Property ID" must be a currency ID created by the address)|o|int|
+|Property Category|"Organization"|o|string|
+|Property Subcategory|"Token"|o|string|
+|Property Name|"GcoinToken"|o|string|
+|Property URL|"gcoin.com.tw"|o|string|
+|Property Data|"What ever you want for describing the property"|o|string|
+|FUND APPLICATION|100 (any number > 0)|o|int|
+
+#### Example
+./omnicore-cli -testnet "gcoin_apply_license_and_fund" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" 2 1 0 "Organization" "Token" GcoinToken "gcoin.com.tw" "What ever you want for describing the property" 100
+#### Output
+tx hash
+(e.g. 2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9)
+
+## gcoin_vote_for_license
+#### Description
+Tx Type: 500
+
+Broadcast a "vote for license" transaction into blockchain.
+
+Only Alliance's vote will be valid.
+
+#### Parameters
+|Name|Description|Required|Type|
+|----|-----------|:------:|----|
+|from_address|sender's address. Must be alliance.|o|string|
+|property_id|aimed property id to vote|o|string|
+|vote_type|approve or reject(in lower case)|o|string|
+
+#### Example
+./omnicore -testnet gcoin_vote_for_license "from_address" 2147483651 "approve"
+#### Output
+tx hash
 
 ## gcoin_apply_alliance
 #### Description
