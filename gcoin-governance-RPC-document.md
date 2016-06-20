@@ -123,7 +123,7 @@ tx hash
 
 ## gcoin_apply_license_and_fund
 #### Description
-Tx Type: 502
+Tx Type: 401
 
 Creating a managed smart property does not automatically grant any tokens to the address that broadcasts the transaction. Instead two additional transaction types exist to actively manage the size of the token pool: Grant Tokens and Revoke Tokens.
 
@@ -151,11 +151,11 @@ A property can be replaced and appended multiple times, even abandoning and un-a
 tx hash
 (e.g. 2af724483503d4bdd3f73bedc0d7e93bed3319d6c028e8cf4bb53548b30ac9c9)
 
-## gcoin_vote_for_license
+## gcoin_vote_for_license_and_fund
 #### Description
-Tx Type: 500
+Tx Type: 502
 
-Broadcast a "vote for license" transaction into blockchain.
+Broadcast a "vote for license and fund" transaction into blockchain.
 
 Only Alliance's vote will be valid.
 
@@ -167,7 +167,7 @@ Only Alliance's vote will be valid.
 |vote_type|approve or reject(in lower case)|o|string|
 
 #### Example
-./omnicore -testnet gcoin_vote_for_license "from_address" 2147483651 "approve"
+./omnicore -testnet "gcoin_vote_for_license_and_fund" "from_address" 2147483651 "approve"
 #### Output
 tx hash
 
