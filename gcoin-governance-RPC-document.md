@@ -5,7 +5,7 @@ Welcome to the omnicore with Gcoin feature(governance structure) wiki!
 **License**
 - [gcoin_apply_license] (#gcoin_apply_license)
 - [gcoin_vote_for_license](#gcoin_vote_for_license)
-- [gcoin_grantlicense] (#gcoin_grantlicense)
+- [gcoin_mint_license] (#gcoin_mint_license)
 - [gcoin_listproperties] (#gcoin_listproperties)
 - [gcoin_apply_license_and_fund] (#gcoin_apply_license_and_fund)
 - [gcoin_vote_for_license_and_fund](#gcoin_vote_for_license_and_fund)
@@ -68,13 +68,13 @@ Only Alliance's vote will be valid.
 #### Output
 tx hash
 
-## gcoin_gcoin_grantlicense
+## gcoin_mint_license
 #### Description
 Tx Type: 55
 
-Issue or grant new units of managed tokens.
+Issue or mint new units of managed tokens.
 
-A property can only be granted by the address issued corresponding license.
+A property can only be minted by the address issued corresponding license.
 
 #### Parameters
 |Name|Example|Required|Type|
@@ -86,7 +86,7 @@ A property can only be granted by the address issued corresponding license.
 |memo|"What ever you want for describing the property"|o|string|
 
 #### Example
-./omnicore-cli -testnet "omni_sendgrant" "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" "mm7JJBx74hBCR93hYiW7rY5oxEVTsXs4Yp" 2147484791 "1000" "What ever you want for describing the property"
+./omnicore-cli -testnet gcoin_mint_license "mjZe4haCrjUcDHdGuX5kBn6sNhv65QTTRc" "mm7JJBx74hBCR93hYiW7rY5oxEVTsXs4Yp" 2147484791 "1000" "What ever you want for describing the property"
 #### Output
 tx hash
 
