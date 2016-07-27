@@ -64,7 +64,7 @@ Only Alliance's vote will be valid.
 |vote_type|approve or reject(in lower case)|o|string|
 
 #### Example
-./omnicore -testnet gcoin_vote_for_license "from_address" 2147483651 "approve"
+./omnicore-cli -testnet gcoin_vote_for_license "from_address" 2147483651 "approve"
 #### Output
 tx hash
 
@@ -167,7 +167,7 @@ Only Alliance's vote will be valid.
 |vote_type|approve or reject(in lower case)|o|string|
 
 #### Example
-./omnicore -testnet "gcoin_vote_for_license_and_fund" "from_address" 2147483651 "approve"
+./omnicore-cli -testnet "gcoin_vote_for_license_and_fund" "from_address" 2147483651 "approve"
 #### Output
 tx hash
 
@@ -195,7 +195,7 @@ Only qualified alliance's vote will be valid.
 |vote_type|approve or reject(in lower case)|o|string|
 
 #### Example
-./omnicore -testnet gcoin_vote_for_alliance "from_address" "to_address" "approve"
+./omnicore-cli -testnet gcoin_vote_for_alliance "from_address" "to_address" "approve"
 #### Output
 tx hash
 
@@ -208,7 +208,7 @@ List all alliance info.
 No parameters.
 
 #### Example
-./omnicore -testnet gcoin_get_alliance_info_list
+./omnicore-cli -testnet gcoin_get_alliance_info_list
 #### Output
 [
     {
@@ -230,7 +230,7 @@ Show alliance info of given address.
 |address|alliance's address|o|string|
 
 #### Example
-./omnicore -testnet gcoin_get_alliacne_info_by_address mkpobptP1mSS6uzDAUE7uh23Wgq4MvXbPN
+./omnicore-cli -testnet gcoin_get_alliacne_info_by_address mkpobptP1mSS6uzDAUE7uh23Wgq4MvXbPN
 #### Output
 [
     {
@@ -254,7 +254,7 @@ Broadcast a simple class c (OP_RETURN) packet with given data into blockchain ne
 |to_address|receiver's address|o|string|
 |data|Any string you want to put into packet|x|string|
 #### Example
-./omnicore -testnet test_class_c "addr1" "addr2" "some_data"
+./omnicore-cli -testnet test_class_c "addr1" "addr2" "some_data"
 #### Output
 tx hash
 
@@ -269,7 +269,7 @@ Broadcast a simple class b (multisig) packet with given data into blockchain net
 |to_address|receiver's address|o|string|
 |data|Any string you want to put into packet|x|string|
 #### Example
-./omnicore -testnet test_class_b "addr1" "addr2" "some_data"
+./omnicore-cli -testnet test_class_b "addr1" "addr2" "some_data"
 #### Output
 tx hash
 
@@ -285,6 +285,6 @@ Sender will be Exodus address.
 |----|-----------|:------:|----|
 |address|receiver address|o|string|
 #### Example
-./omnicore -testnet test_multisig_tx "addr1" "addr2" ....
+./omnicore-cli -testnet test_multisig_tx "addr1" "addr2" ....
 #### Output
 tx hash
